@@ -1,0 +1,13 @@
+{
+    "[development]": {
+        "require": {
+            "db": {
+                "credentials": {
+                    "database": "memory:"
+                },
+                "kind": "sqlite"
+            }
+        }
+    }
+   
+}
