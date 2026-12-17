@@ -1,6 +1,6 @@
 {
     "[development]": {
-        "require": {
+        "requires": {
             "db": {
                 "credentials": {
                     "database": "memory:"
