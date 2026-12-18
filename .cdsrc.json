@@ -1,13 +1,12 @@
 {
-    "[development]": {
-        "require": {
-            "db": {
-                "credentials": {
-                    "database": "memory:"
-                },
-                "kind": "sqlite"
-            }
+  "[development]": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentials": {
+          "url": ":memory:"
         }
+      }
     }
-   
+  }
 }
