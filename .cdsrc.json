@@ -2,9 +2,9 @@
   "[development]": {
     "requires": {
       "db": {
-        "kind": "sqlite",
+        "kind": "sqlite", 
         "credentials": {
-          "url": "memory:"
+          "url": ":memory:"
         }
       }
     }
