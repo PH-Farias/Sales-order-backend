@@ -1,0 +1,16 @@
+GET http://localhost:4004/odata/v4/main/SalesOrderHeaders
+Content-Type: application/json
+
+### Criando ID
+
+POST http://localhost:4004/odata/v4/main/SalesOrderHeaders
+Content-Type: application/json
+
+{
+    "ID": "TEST"
+}
+
+### Lendo o ID criado
+
+GET http://localhost:4004/odata/v4/main/SalesOrderHeaders('1234')
+Content-Type: application/json
