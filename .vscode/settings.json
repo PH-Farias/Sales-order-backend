@@ -1,0 +1,11 @@
+{
+  "remote.autoForwardPortsFallback": 0,
+  "remote.portsAttributes": {
+    "4004": {
+      "label": "CAP",
+      "protocol": "http",
+      "onAutoForward": "openBrowser",
+      "requireLocalPort": true
+    }
+  }
+}
