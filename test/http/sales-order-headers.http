@@ -12,5 +12,5 @@ Content-Type: application/json
 
 ### Lendo o ID criado
 
-GET http://localhost:4004/odata/v4/main/SalesOrderHeaders('1234')
+GET http://localhost:4004/odata/v4/main/SalesOrderHeaders('TEST')
 Content-Type: application/json
