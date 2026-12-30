@@ -1,9 +1,11 @@
-GET http://localhost:4004/odata/v4/main/SalesOrderHeaders
+@localhost=http://localhost:4004/odata/v4/main
+
+GET {{localhost}}/SalesOrderHeaders
 Content-Type: application/json
 
 ### Criando ID
 
-POST http://localhost:4004/odata/v4/main/SalesOrderHeaders
+POST {{localhost}}/SalesOrderHeaders
 Content-Type: application/json
 
 {
@@ -12,5 +14,5 @@ Content-Type: application/json
 
 ### Lendo o ID criado
 
-GET http://localhost:4004/odata/v4/main/SalesOrderHeaders('TEST')
+GET {{localhost}}/SalesOrderHeaders('TEST')
 Content-Type: application/json
