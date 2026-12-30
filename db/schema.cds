@@ -14,7 +14,7 @@ entity SalesOrderItems {
         header: Association to SalesOrderHeaders;
         product: Association to Products;
         quantity: Integer;
-        price: Decimal;(15,2);
+        price: Decimal(15,2);
 }
 
 entity Customers {
@@ -27,5 +27,5 @@ entity Customers {
 entity Products {
     key id: UUID;
         name: String(255);
-        price: Decimal;(15,2);
+        price: Decimal(15,2);
 }

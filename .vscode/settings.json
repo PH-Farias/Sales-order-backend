@@ -7,5 +7,16 @@
       "onAutoForward": "openBrowser",
       "requireLocalPort": true
     }
-  }
+  },
+  "eslint.validate": [
+    "cds",
+    "csn",
+    "csv",
+    "csv (semicolon)",
+    "tsv",
+    "tab",
+    "javascript",
+    "typescript",
+    "java"
+  ]
 }
