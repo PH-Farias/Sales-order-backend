@@ -1,4 +1,7 @@
 {
+"runtime": {
+    "put_as_replace": true
+  },
   "[development]": {
     "requires": {
       "db": {
