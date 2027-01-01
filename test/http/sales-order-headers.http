@@ -1,3 +1,4 @@
+# Chamadas HTTP de SalesOrderHeaders (listar, criar, ler por chave).
 @localhost=http://localhost:4004/odata/v4/main
 
 GET {{localhost}}/SalesOrderHeaders

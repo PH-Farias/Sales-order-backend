@@ -1,4 +1,5 @@
 {
+  // Porta 4004: não auto-forward para 4005 (WSL já publica localhost:4004).
   "remote.autoForwardPortsFallback": 0,
   "remote.restoreForwardedPorts": false,
   "remote.portsAttributes": {

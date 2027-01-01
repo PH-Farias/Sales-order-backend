@@ -1,3 +1,4 @@
+// Modelo persistente (db): cabeçalho, itens, clientes e produtos da ordem de venda.
 using {managed} from '@sap/cds/common'; 
 
 namespace sales;

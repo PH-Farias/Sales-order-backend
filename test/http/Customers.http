@@ -1,3 +1,5 @@
+# CRUD de Customers no MainService (GET, POST, DELETE, PUT, PATCH).
+# PUT = replace (cdsrc put_as_replace); PATCH = só os campos do body.
 @localhost=http://localhost:4004/odata/v4/main
 @id=5bd2850b-5eb1-49b6-8080-cca2d2fa1ef9
 

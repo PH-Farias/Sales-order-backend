@@ -1,16 +1,14 @@
 {
-  "cds": {
-    "runtime": {
-      "put_as_replace": true
-    }
+  "runtime": {
+    "put_as_replace": true
   },
   "[development]": {
     "requires": {
       "db": {
-          "credentials": {
-              "database": ":memory:"
-        },
-        "kind": "sqlite"
+        "kind": "sqlite",
+        "credentials": {
+          "url": ":memory:"
+        }
       }
     }
   }

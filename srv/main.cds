@@ -1,3 +1,4 @@
+// Serviço OData MainService: expõe headers, customers e products (itens via composition).
 using { sales } from '../db/schema.cds';
 
 service MainService {
