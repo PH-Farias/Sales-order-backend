@@ -12,22 +12,31 @@ Content-Type: application/json
 
 {
     "id": "{{id}}",
-    "firstName": "Pedro Henrique",
-    "lastName": "Farias",
+    "firstName": "Pedro Farias",
+    "lastName": "123",
     "email": "phrfarias@outlook.com"
 }
 
 
 ###
 
-DELETE {{localhost}}/Customers('5bd2850b-5eb1-49b6-8080-cca2d2fa1ef9')
+DELETE {{localhost}}/Customers(id={{id}})
 Content-Type: application/json
 
 ###
 
-PUT {{localhost}}/Customers('5bd2850b-5eb1-49b6-8080-cca2d2fa1ef9')
+PUT {{localhost}}/Customers(id={{id}})
 Content-Type: application/json
 
 {
     "firstName": "Pedro Farias"
+}
+
+###
+
+PATCH {{localhost}}/Customers(id={{id}})
+Content-Type: application/json
+
+{
+    "firstName": "Iara"
 }
