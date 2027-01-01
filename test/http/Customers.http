@@ -1,0 +1,32 @@
+@localhost=http://localhost:4004/odata/v4/main
+@ID=5bd2850b-5eb1-49b6-8080-cca2d2fa1ef9
+
+
+GET http://{{localhost}}/Customers
+content-type: application/json
+
+
+POST http://localhost:4004/odata/v4/main/Customers
+Content-Type: application/json
+
+{
+    "id": "{{ID}}",
+    "firstName": "Pedro Henrique",
+    "lastName": "Farias",
+    "email": "phrfarias@outlook.com"
+}
+
+
+###
+
+DELETE {{localhost}}/Customers('5bd2850b-5eb1-49b6-8080-cca2d2fa1ef9')
+Content-Type: application/json
+
+###
+
+PUT {{localhost}}/Customers('5bd2850b-5eb1-49b6-8080-cca2d2fa1ef9')
+Content-Type: application/json
+
+{
+    "firstName": "Pedro Farias",
+}
