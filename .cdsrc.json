@@ -1,6 +1,8 @@
 {
-"runtime": {
-    "put_as_replace": true
+  "cds": {
+    "runtime": {
+      "put_as_replace": true
+    }
   },
   "[development]": {
     "requires": {
