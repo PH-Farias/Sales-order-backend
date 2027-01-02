@@ -1,19 +1,64 @@
-# Chamadas HTTP de SalesOrderHeaders (listar, criar, ler por chave).
+# CRUD de SalesOrderHeaders no MainService (GET, POST, DELETE, PUT, PATCH).
+# PUT = replace (cdsrc put_as_replace); PATCH = só os campos do body.
 @localhost=http://localhost:4004/odata/v4/main
+@id=7c3e91a0-4b2f-4d18-9e6a-1f8c0d5a2b33
+@customerId=25311072-6695-41e7-89eb-205b9c0440fb
+@productId=17872848-9cd2-4b2f-984b-f23b709d1439
+@itemId=a1b2c3d4-e5f6-4789-8abc-def012345678
 
 GET {{localhost}}/SalesOrderHeaders
 Content-Type: application/json
 
-### Criando ID
-
+###
 POST {{localhost}}/SalesOrderHeaders
 Content-Type: application/json
 
 {
-    "ID": "TEST"
+    "id": "{{id}}",
+    "customer_id": "{{customerId}}",
+    "totalAmount": 199.90,
+    "items": [
+        {
+            "id": "{{itemId}}",
+            "product_id": "{{productId}}",
+            "quantity": 10,
+            "price": 2.99
+        }
+    ]
 }
 
-### Lendo o ID criado
+###
 
-GET {{localhost}}/SalesOrderHeaders('TEST')
+GET {{localhost}}/SalesOrderHeaders(id={{id}})
 Content-Type: application/json
+
+###
+
+DELETE {{localhost}}/SalesOrderHeaders(id={{id}})
+Content-Type: application/json
+
+###
+
+PUT {{localhost}}/SalesOrderHeaders(id={{id}})
+Content-Type: application/json
+
+{
+    "totalAmount": 250.00
+}
+
+###
+
+PATCH {{localhost}}/SalesOrderHeaders(id={{id}})
+Content-Type: application/json
+
+{
+    "totalAmount": 310.50
+}
+
+###
+#Buscar todos os pedidos maiores ou iguais a x valor
+GET {{localhost}}/SalesOrderHeaders?$filter=totalAmount ge 2000
+
+###
+#BUscar todos os pedidos maiores ou iguais a 1000
+GET {{localhost}}/SalesOrderHeaders?$filter=totalAmount le 500

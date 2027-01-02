@@ -1,0 +1,54 @@
+@localhost=http://localhost:4004/odata/v4/main
+@id=7c3e91a0-4b2f-4d18-9e6a-1f8c0d5a2b33
+@customerId=25311072-6695-41e7-89eb-205b9c0440fb
+@productId=17872848-9cd2-4b2f-984b-f23b709d1439
+@itemId=a1b2c3d4-e5f6-4789-8abc-def012345678
+
+GET {{localhost}}/SalesOrderHeaders
+Content-Type: application/json
+
+###
+POST {{localhost}}/SalesOrderHeaders
+Content-Type: application/json
+
+{
+    "id": "{{id}}",
+    "customer_id": "{{customerId}}",
+    "totalAmount": 199.90,
+    "items": [
+        {
+            "id": "{{itemId}}",
+            "product_id": "{{productId}}",
+            "quantity": 10,
+            "price": 2.99
+        }
+    ]
+}
+
+###
+
+GET {{localhost}}/SalesOrderHeaders(id={{id}})
+Content-Type: application/json
+
+###
+
+DELETE {{localhost}}/SalesOrderHeaders(id={{id}})
+Content-Type: application/json
+
+###
+
+PUT {{localhost}}/SalesOrderHeaders(id={{id}})
+Content-Type: application/json
+
+{
+    "totalAmount": 250.00
+}
+
+###
+
+PATCH {{localhost}}/SalesOrderHeaders(id={{id}})
+Content-Type: application/json
+
+{
+    "totalAmount": 310.50
+}
