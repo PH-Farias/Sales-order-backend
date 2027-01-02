@@ -42,3 +42,7 @@ Content-Type: application/json
 {
     "firstName": "Iara"
 }
+
+###
+GET {{localhost}}/Customers?$filter=not endswith(firstname, "ilk")
+
